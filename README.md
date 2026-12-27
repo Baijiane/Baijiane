@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/readladder-icon.png" width="88" height="88" alt="ReadLadder icon" />
+<img src="assets/09b2757cfa2aa3579f564d8f08bef4ee.jpg" width="88" height="88" alt="ReadLadder icon" />
 
 # Muyouzhi
 
