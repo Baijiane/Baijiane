@@ -32,7 +32,9 @@
 
 <a href="https://github.com/Baijiane/ReadLadder/releases/latest"><b>下载最新版 →</b></a> · <a href="https://github.com/Baijiane/ReadLadder">源码与文档 →</a>
 
-<img src="https://raw.githubusercontent.com/Baijiane/ReadLadder/main/docs/screenshots/01-library.png" alt="ReadLadder 文献库" width="760" />
+<img src="./assets/readladder-library.png" alt="ReadLadder 文献库" width="760" />
+
+<img src="./assets/readladder-coach.png" alt="ReadLadder 划词精读：先看难词，再看整句意思、句式结构与写作解析" width="760" />
 
 ### [Sorter · 轻量文献整理大师](https://github.com/Baijiane/Sorter)
 
@@ -44,7 +46,7 @@
 
 <a href="https://github.com/Baijiane/Sorter/releases/latest"><b>下载最新版 →</b></a> · <a href="https://github.com/Baijiane/Sorter">使用说明 →</a>
 
-<img src="https://raw.githubusercontent.com/Baijiane/Sorter/main/sorter-library.png" alt="Sorter 文献库" width="760" />
+<img src="./assets/sorter-library.png" alt="Sorter 文献库" width="760" />
 
 ## 我怎么做事
 
